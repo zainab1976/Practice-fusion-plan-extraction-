@@ -1,0 +1,27 @@
+{
+  "name": "practice-fusion-plans-exporting",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "export-plans": "node export-plans.mjs",
+    "save-auth": "node save-auth.mjs",
+    "pf-flow": "node index.js",
+    "pf-flow:auto": "node index.js --headless --fast",
+    "export-insurance": "node export-insurance-dob.mjs",
+    "codegen:login": "playwright codegen \"https://static.practicefusion.com/apps/ehr/index.html#/login\"",
+    "test:e2e": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  },
+  "dependencies": {
+    "tesseract.js": "^5.1.1",
+    "xlsx": "^0.18.5"
+  }
+}
